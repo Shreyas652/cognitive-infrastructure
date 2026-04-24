@@ -1,0 +1,61 @@
+{
+  "performance_tests": {
+    "test_11_concurrent_agent_creation": {
+      "description": "Measure system performance under concurrent load",
+      "test_parameters": {
+        "concurrent_users": [
+          1,
+          5,
+          10,
+          25,
+          50,
+          100
+        ],
+        "agents_per_user": [
+          1,
+          3,
+          5
+        ],
+        "test_duration": "5 minutes each scenario"
+      },
+      "metrics_to_measure": {
+        "response_time": "Average and 95th percentile",
+        "throughput": "Agents created per second",
+        "error_rate": "Percentage of failed requests",
+        "resource_utilization": "CPU, memory, disk usage"
+      },
+      "performance_targets": {
+        "avg_response_time": "< 2 seconds",
+        "95th_percentile": "< 5 seconds",
+        "throughput": "> 10 agents/second",
+        "error_rate": "< 1%",
+        "cpu_utilization": "< 80%",
+        "memory_usage": "< 4GB"
+      }
+    },
+    "test_12_large_scale_collaboration": {
+      "description": "Test multi-agent system with many agents",
+      "scenario": "100 agents collaborating on complex enterprise workflow",
+      "agent_distribution": {
+        "data_processors": 20,
+        "analysts": 15,
+        "coordinators": 10,
+        "specialists": 30,
+        "reporters": 15,
+        "supervisors": 10
+      },
+      "collaboration_complexity": {
+        "total_interactions": "500+ per minute",
+        "dependency_chains": "Up to 10 levels deep",
+        "parallel_processes": "20+ simultaneous workflows",
+        "data_volume": "1GB+ processed per hour"
+      },
+      "scalability_metrics": {
+        "coordination_overhead": "< 10% of total processing time",
+        "communication_latency": "< 100ms average",
+        "workflow_completion": "< 2x single-agent time",
+        "system_stability": "Zero crashes over 24 hours"
+      }
+    }
+  }
+}

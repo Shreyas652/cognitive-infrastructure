@@ -1,0 +1,120 @@
+{
+  "basic_agent_creation": {
+    "test_01_simple_content_creator": {
+      "description": "Create a basic blog content writer agent",
+      "input": {
+        "agent_name": "BlogWriter-001",
+        "agent_description": "Creates engaging blog posts about technology trends",
+        "capabilities": [
+          "content_writing",
+          "research",
+          "seo_optimization"
+        ],
+        "target_audience": "Tech professionals and enthusiasts",
+        "tone": "Professional yet accessible",
+        "word_count_range": [
+          800,
+          1500
+        ]
+      },
+      "expected_outcome": {
+        "agent_created": true,
+        "capabilities_assigned": 3,
+        "template_used": "content_creator_basic",
+        "estimated_setup_time": "< 30 seconds"
+      },
+      "test_task": {
+        "prompt": "Write a blog post about the future of AI in healthcare",
+        "expected_elements": [
+          "introduction",
+          "main_points",
+          "conclusion",
+          "SEO_keywords"
+        ],
+        "quality_metrics": {
+          "readability_score": "> 70",
+          "seo_keyword_density": "1-3%",
+          "engagement_potential": "High"
+        }
+      }
+    },
+    "test_02_data_analyst": {
+      "description": "Create a business data analyst agent",
+      "input": {
+        "agent_name": "DataAnalyst-Pro",
+        "agent_description": "Analyzes business data and generates insights",
+        "capabilities": [
+          "data_analysis",
+          "visualization",
+          "reporting"
+        ],
+        "data_sources": [
+          "csv",
+          "json",
+          "databases"
+        ],
+        "analysis_types": [
+          "trend_analysis",
+          "correlation",
+          "forecasting"
+        ]
+      },
+      "expected_outcome": {
+        "agent_created": true,
+        "data_connectors_configured": true,
+        "analysis_templates_loaded": true
+      },
+      "test_task": {
+        "data_input": "sample_sales_data.csv",
+        "analysis_request": "Identify top-performing products and seasonal trends",
+        "expected_outputs": [
+          "charts",
+          "summary_report",
+          "recommendations"
+        ]
+      }
+    },
+    "test_03_customer_support": {
+      "description": "Create an intelligent customer support agent",
+      "input": {
+        "agent_name": "SupportBot-Elite",
+        "agent_description": "Handles customer inquiries with empathy and accuracy",
+        "capabilities": [
+          "natural_language_processing",
+          "knowledge_base_search",
+          "escalation_management"
+        ],
+        "response_style": "Empathetic and solution-focused",
+        "knowledge_domains": [
+          "product_info",
+          "troubleshooting",
+          "billing"
+        ]
+      },
+      "expected_outcome": {
+        "agent_created": true,
+        "knowledge_base_connected": true,
+        "escalation_rules_set": true
+      },
+      "test_scenarios": [
+        {
+          "customer_query": "My subscription isn't working after payment",
+          "expected_response_elements": [
+            "acknowledgment",
+            "information_gathering",
+            "solution_steps",
+            "follow_up"
+          ]
+        },
+        {
+          "customer_query": "How do I cancel my account?",
+          "expected_response_elements": [
+            "retention_attempt",
+            "cancellation_process",
+            "feedback_collection"
+          ]
+        }
+      ]
+    }
+  }
+}

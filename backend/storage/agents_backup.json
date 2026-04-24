@@ -1,0 +1,28 @@
+[
+  {
+    "id": "62de0e75-00f4-4194-9c5a-3ca81b50bcff",
+    "name": "BlogContentCreator-001",
+    "description": "An intelligent content creation agent that analyzes trending topics, researches target audiences, and generates high-quality blog posts with SEO optimization. The agent should understand brand voice, incorporate relevant keywords, and create engaging content that drives traffic and conversions.",
+    "capabilities": [],
+    "status": "active",
+    "created_at": "2025-08-09T12:10:57.073622",
+    "performance_score": 0.85,
+    "tasks_completed": 5,
+    "last_active": "2025-08-09T13:04:48.592372"
+  },
+  {
+    "id": "0eee87fe-a8ea-45f6-ba49-c508d1168bfa",
+    "name": "TestBot-Demo",
+    "description": "A test agent for system validation",
+    "capabilities": [
+      "conversation",
+      "testing",
+      "validation"
+    ],
+    "status": "active",
+    "created_at": "2025-08-09T12:36:43.354489",
+    "performance_score": 0.85,
+    "tasks_completed": 0,
+    "last_active": "2025-08-09T12:36:43.354489"
+  }
+]

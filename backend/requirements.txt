@@ -1,0 +1,35 @@
+# Core AI dependencies
+aiohttp>=3.8.0
+httpx>=0.25.0
+
+# FastAPI backend
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websockets>=11.0
+python-multipart>=0.0.6
+
+# Database and storage
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Development tools
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Optional dependencies (install if needed)
+# ollama>=0.1.0
+# langchain>=0.1.0
+# langchain-community>=0.0.13
+# chromadb>=0.4.0
+# sentence-transformers>=2.2.0
+# redis>=5.0.0
+# openai>=1.0.0
+# anthropic>=0.7.0
+# transformers>=4.35.0
+# torch>=2.0.0

@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2025-08-09T13:59:18.644535",
+    "type": "chat_error",
+    "message": "'metrics'",
+    "context": {
+      "agent_id": "0eee87fe-a8ea-45f6-ba49-c508d1168bfa",
+      "message_length": 50
+    },
+    "severity": "error"
+  },
+  {
+    "timestamp": "2025-08-09T13:59:41.386937",
+    "type": "chat_error",
+    "message": "'metrics'",
+    "context": {
+      "agent_id": "0eee87fe-a8ea-45f6-ba49-c508d1168bfa",
+      "message_length": 45
+    },
+    "severity": "error"
+  },
+  {
+    "timestamp": "2025-08-09T13:59:42.958344",
+    "type": "chat_error",
+    "message": "'metrics'",
+    "context": {
+      "agent_id": "0eee87fe-a8ea-45f6-ba49-c508d1168bfa",
+      "message_length": 66
+    },
+    "severity": "error"
+  },
+  {
+    "timestamp": "2025-08-10T18:55:14.624337",
+    "type": "chat_error",
+    "message": "'metrics'",
+    "context": {
+      "agent_id": "62de0e75-00f4-4194-9c5a-3ca81b50bcff",
+      "message_length": 26
+    },
+    "severity": "error"
+  }
+]

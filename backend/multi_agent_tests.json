@@ -1,0 +1,202 @@
+{
+  "multi_agent_collaboration": {
+    "test_06_product_launch_campaign": {
+      "description": "Coordinated product launch with multiple specialist agents",
+      "scenario": "Tech startup launching revolutionary AI product",
+      "collaboration_network": {
+        "MarketResearcher": {
+          "responsibilities": [
+            "competitor_analysis",
+            "market_sizing",
+            "trend_identification"
+          ],
+          "collaborates_with": [
+            "StrategyPlanner",
+            "ContentCreator"
+          ],
+          "outputs": [
+            "market_report",
+            "competitor_profiles",
+            "opportunity_analysis"
+          ]
+        },
+        "StrategyPlanner": {
+          "responsibilities": [
+            "go_to_market_strategy",
+            "pricing_strategy",
+            "channel_strategy"
+          ],
+          "collaborates_with": [
+            "MarketResearcher",
+            "CampaignManager"
+          ],
+          "outputs": [
+            "strategy_document",
+            "pricing_model",
+            "channel_plan"
+          ]
+        },
+        "ContentCreator": {
+          "responsibilities": [
+            "copy_writing",
+            "content_strategy",
+            "brand_messaging"
+          ],
+          "collaborates_with": [
+            "DesignSpecialist",
+            "SocialMediaManager"
+          ],
+          "outputs": [
+            "website_copy",
+            "marketing_materials",
+            "press_releases"
+          ]
+        },
+        "DesignSpecialist": {
+          "responsibilities": [
+            "visual_design",
+            "brand_guidelines",
+            "asset_creation"
+          ],
+          "collaborates_with": [
+            "ContentCreator",
+            "WebDeveloper"
+          ],
+          "outputs": [
+            "design_assets",
+            "brand_guide",
+            "visual_mockups"
+          ]
+        },
+        "SocialMediaManager": {
+          "responsibilities": [
+            "social_strategy",
+            "content_calendar",
+            "community_management"
+          ],
+          "collaborates_with": [
+            "ContentCreator",
+            "InfluencerRelations"
+          ],
+          "outputs": [
+            "social_calendar",
+            "engagement_strategy",
+            "content_templates"
+          ]
+        },
+        "CampaignManager": {
+          "responsibilities": [
+            "campaign_coordination",
+            "timeline_management",
+            "performance_tracking"
+          ],
+          "collaborates_with": [
+            "ALL_AGENTS"
+          ],
+          "outputs": [
+            "project_plan",
+            "milestone_tracking",
+            "performance_reports"
+          ]
+        }
+      },
+      "collaboration_patterns": [
+        "Sequential: MarketResearcher \u2192 StrategyPlanner \u2192 CampaignManager",
+        "Parallel: ContentCreator + DesignSpecialist \u2192 Combined deliverables",
+        "Iterative: CampaignManager \u2194 All agents for refinements",
+        "Cross-functional: All agents contribute to final strategy review"
+      ],
+      "success_metrics": {
+        "coordination_efficiency": "> 90%",
+        "deliverable_quality": "> 4.5/5",
+        "timeline_adherence": "> 95%",
+        "stakeholder_satisfaction": "> 4.8/5"
+      }
+    },
+    "test_07_crisis_management_response": {
+      "description": "Real-time crisis response coordination",
+      "scenario": "Major security breach requires immediate coordinated response",
+      "crisis_timeline": "0-24 hours post-incident",
+      "response_team": {
+        "IncidentCommander": {
+          "role": "Overall crisis coordination and decision making",
+          "immediate_actions": [
+            "assess_severity",
+            "activate_response_team",
+            "stakeholder_notification"
+          ],
+          "ongoing_responsibilities": [
+            "resource_allocation",
+            "progress_monitoring",
+            "strategic_decisions"
+          ]
+        },
+        "TechnicalInvestigator": {
+          "role": "Technical incident analysis and resolution",
+          "immediate_actions": [
+            "contain_breach",
+            "analyze_attack_vector",
+            "implement_fixes"
+          ],
+          "ongoing_responsibilities": [
+            "forensic_analysis",
+            "security_hardening",
+            "system_monitoring"
+          ]
+        },
+        "CommunicationsManager": {
+          "role": "Internal and external communications",
+          "immediate_actions": [
+            "draft_internal_alert",
+            "prepare_customer_notification",
+            "media_response"
+          ],
+          "ongoing_responsibilities": [
+            "stakeholder_updates",
+            "media_relations",
+            "reputation_management"
+          ]
+        },
+        "LegalAdvisor": {
+          "role": "Legal and regulatory compliance",
+          "immediate_actions": [
+            "assess_legal_obligations",
+            "regulatory_notifications",
+            "evidence_preservation"
+          ],
+          "ongoing_responsibilities": [
+            "legal_strategy",
+            "compliance_monitoring",
+            "litigation_support"
+          ]
+        },
+        "CustomerAdvocate": {
+          "role": "Customer impact assessment and support",
+          "immediate_actions": [
+            "identify_affected_customers",
+            "prepare_support_responses",
+            "escalation_procedures"
+          ],
+          "ongoing_responsibilities": [
+            "customer_communications",
+            "support_coordination",
+            "satisfaction_monitoring"
+          ]
+        }
+      },
+      "real_time_coordination": {
+        "communication_frequency": "Every 15 minutes initially, then hourly",
+        "decision_escalation": "Automated for predefined scenarios",
+        "resource_reallocation": "Dynamic based on situation evolution",
+        "external_coordination": "Automatic regulatory notifications"
+      },
+      "success_metrics": {
+        "response_time": "< 30 minutes",
+        "containment_time": "< 2 hours",
+        "customer_communication": "< 4 hours",
+        "full_resolution": "< 24 hours",
+        "reputation_impact": "Minimal"
+      }
+    }
+  }
+}

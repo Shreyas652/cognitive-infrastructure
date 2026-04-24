@@ -1,0 +1,126 @@
+{
+  "enterprise_workflows": {
+    "test_04_hr_onboarding_system": {
+      "description": "Multi-step employee onboarding automation",
+      "scenario": "Fortune 500 company automates complete onboarding process",
+      "agents_required": [
+        {
+          "name": "DocumentProcessor",
+          "role": "Process and validate new hire paperwork",
+          "capabilities": [
+            "document_ocr",
+            "data_validation",
+            "compliance_checking"
+          ]
+        },
+        {
+          "name": "SystemProvisioner",
+          "role": "Set up IT accounts and access",
+          "capabilities": [
+            "account_creation",
+            "permission_assignment",
+            "security_setup"
+          ]
+        },
+        {
+          "name": "TrainingCoordinator",
+          "role": "Schedule and track mandatory training",
+          "capabilities": [
+            "calendar_management",
+            "progress_tracking",
+            "certification_verification"
+          ]
+        },
+        {
+          "name": "WelcomeAmbassador",
+          "role": "Provide personalized welcome experience",
+          "capabilities": [
+            "personalization",
+            "communication",
+            "culture_introduction"
+          ]
+        }
+      ],
+      "workflow_steps": [
+        "Document collection and validation",
+        "Background check coordination",
+        "System account creation",
+        "Equipment provisioning",
+        "Training schedule creation",
+        "Welcome package personalization",
+        "First-day coordination",
+        "30-day check-in scheduling"
+      ],
+      "success_metrics": {
+        "process_completion_time": "< 2 hours",
+        "accuracy_rate": "> 99.5%",
+        "new_hire_satisfaction": "> 4.8/5",
+        "compliance_score": "100%"
+      }
+    },
+    "test_05_financial_reporting_pipeline": {
+      "description": "Automated financial reporting and analysis system",
+      "scenario": "CFO needs comprehensive monthly financial reports",
+      "agents_required": [
+        {
+          "name": "DataAggregator",
+          "role": "Collect data from multiple financial systems",
+          "capabilities": [
+            "api_integration",
+            "data_extraction",
+            "validation"
+          ]
+        },
+        {
+          "name": "ReportAnalyst",
+          "role": "Analyze trends and generate insights",
+          "capabilities": [
+            "financial_analysis",
+            "trend_detection",
+            "variance_analysis"
+          ]
+        },
+        {
+          "name": "ReportDesigner",
+          "role": "Create executive-ready presentations",
+          "capabilities": [
+            "data_visualization",
+            "report_formatting",
+            "executive_summaries"
+          ]
+        },
+        {
+          "name": "ComplianceChecker",
+          "role": "Ensure regulatory compliance",
+          "capabilities": [
+            "regulatory_analysis",
+            "compliance_validation",
+            "audit_preparation"
+          ]
+        }
+      ],
+      "data_sources": [
+        "ERP_system",
+        "CRM_platform",
+        "Banking_APIs",
+        "Expense_management",
+        "Payroll_system"
+      ],
+      "report_outputs": [
+        "Executive dashboard",
+        "P&L statement",
+        "Cash flow analysis",
+        "Budget variance report",
+        "KPI performance metrics",
+        "Compliance summary"
+      ],
+      "automation_schedule": "Monthly, 1st business day",
+      "success_metrics": {
+        "report_generation_time": "< 4 hours",
+        "data_accuracy": "> 99.9%",
+        "executive_satisfaction": "> 4.7/5",
+        "compliance_coverage": "100%"
+      }
+    }
+  }
+}
